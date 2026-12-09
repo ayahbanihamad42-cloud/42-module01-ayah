@@ -1,0 +1,16 @@
+| Action                                                                                         | Owner   | Deadline                                  |
+|-------------------------------------------------------------------------------|------------|---------------------------------------|
+| Quantity increase still needs a decision [Email 7].                | You       | Before confirming the order |
+| Confirms the new delivery date [Email 8].                             | Thomas| In 23 days                                |
+| Confirms the current supplier [Email 9].                                | You        | No deadline specified           |
+| Defines production and quantity limits [Email 10].              | Thomas | Before launch                        |
+| Aiko needs quantity confirmation in 6 days [Email 11].       | You        | Within 6 days                        |
+| Final finish changed to matt brass [Email 12].                       | Sofia      | Within 5 days                        |
+| Sofia will send renders within 5 days [Email 13].                  | Sofia      | Within 5 days                        |
+| New logo affects the packaging [Email 14].                           | Sofia      | Before printing                      |
+| Prototypes delayed to 10 days [Email 15].                            | Thomas | In 10 days                               |
+| Sofia needs packaging instructions [Email 16].                     | You        | When you return                   |
+| Marek needs a project update before meeting [Email 17].| You        | Before the meeting in 3 days |
+| Helena requests a call and firm quantities [Email 18].        | You        | Within the next few days       |
+| 300 extra globes can arrive one week later [Email 19].       | Thoma  | One week after first delivery |
+| Extra lamps can only be delivered after launch [Email 20].| You        | One week after launch           |
